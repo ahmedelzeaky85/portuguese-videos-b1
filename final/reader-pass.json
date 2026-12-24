@@ -1,0 +1,28 @@
+{
+  "exam": "pt-b1-final",
+  "readerPass": "read item by item by eye, all 150, before publishing",
+  "rebuild": {
+    "why": "two day-29 cloze items asked for the same word (engraçado) with the same four choices, so the day carried one question twice",
+    "fix": "make_b1_final.py now skips a cloze word already used on the same day and takes the next candidate word of the sentence; one item changed (pt-b1-final-day29-q05 now asks for melhor), the other 149 are byte-identical",
+    "after": "check_exam.py: 150 questions, 30 days, five per day, index-correct 150/150, correctIndex {1: 50, 2: 50, 3: 50}"
+  },
+  "translate": {
+    "read": 105,
+    "failed": 0,
+    "note": "each item's Arabic is the sentence's own shipped Arabic; distractors come from other days"
+  },
+  "cloze": {
+    "read": 45,
+    "failed": 0,
+    "note": "one duplicate pair found and fixed in the builder; every blank now has a determiner or an agreement cue that leaves one possible answer"
+  },
+  "notes": [
+    "cloze distractors are mechanical gender and number variants, the same house style as A2; several are not real words, which makes some items easier than they should be. Not wrong, but the weakest part of the exam.",
+    "correctIndex uses 1, 2 and 3 only, 50 each; the app's shuffle bias means slot 0 is deliberately never used, as in A2."
+  ],
+  "gates": {
+    "validator": "PASS",
+    "readerPass": "150 read, 1 failed and fixed in the builder, 0 left",
+    "servedShape": "same keys and order as pt-b2-final, pt-c1-final and pt-c2-final"
+  }
+}

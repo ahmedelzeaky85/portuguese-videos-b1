@@ -1,0 +1,2866 @@
+{
+ "id": "pt-b1-final",
+ "level": "B1",
+ "revision": "1",
+ "title_en": "Exame final de B1",
+ "title_ar": "امتحان المستوى B1 النهائي",
+ "maxAttempts": 3,
+ "passRatio": 0.7,
+ "windowDays": 7,
+ "take": 20,
+ "productionStatus": "ready",
+ "releaseStatus": "preview_ready",
+ "questionErrors": [],
+ "questions": [
+  {
+   "id": "pt-b1-final-day01-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Vou começar um curso de português em março.",
+   "sentencePt": "Vou começar um curso de português em março.",
+   "choices": [
+    "أخي يريد ترك العمل دون أن يكون لديه غيره.",
+    "اتُّفق. هكذا يصبح أرخص لنا الاثنين.",
+    "هذا ما أفكّر فيه أيضاً، لكنه لا يسمع.",
+    "سأبدأ دورة في البرتغالية في مارس."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day01",
+   "sourceSentenceId": "pt-b1-day01-s02",
+   "explanationAr": "«Vou começar um curso de português em março.» معناها «سأبدأ دورة في البرتغالية في مارس.»."
+  },
+  {
+   "id": "pt-b1-final-day01-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Nós vamos viajar nas férias, mas ainda não decidimos para onde.",
+   "sentencePt": "Nós vamos viajar nas férias, mas ainda não decidimos para onde.",
+   "choices": [
+    "قال إنه لم يكن يعلم أن الصوت ينتقل. كان لطيفاً جداً.",
+    "في حال أمطرت، سيكون الحفل داخل القاعة.",
+    "كان رائعاً أن أراك، لنكرّرها.",
+    "سنسافر في العطلة، لكننا لم نقرّر إلى أين بعد."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day01",
+   "sourceSentenceId": "pt-b1-day01-s04",
+   "explanationAr": "«Nós vamos viajar nas férias, mas ainda não decidimos para onde.» معناها «سنسافر في العطلة، لكننا لم نقرّر إلى أين بعد.»."
+  },
+  {
+   "id": "pt-b1-final-day01-q03",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "A reunião será na ____ às dez da manhã.",
+   "sentencePt": "A reunião será na ____ às dez da manhã.",
+   "choices": [
+    "quinta-feiras",
+    "quinta-feira",
+    "quinta-feiro",
+    "quinta-feiros"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day01",
+   "sourceSentenceId": "pt-b1-day01-s06",
+   "explanationAr": "«A reunião será na quinta-feira às dez da manhã.» — الكلمة الصحيحة هي «quinta-feira»."
+  },
+  {
+   "id": "pt-b1-final-day01-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Eu vou tentar falar com o ____ ainda hoje.",
+   "sentencePt": "Eu vou tentar falar com o ____ ainda hoje.",
+   "choices": [
+    "gerentees",
+    "gerent",
+    "gerentes",
+    "gerente"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day01",
+   "sourceSentenceId": "pt-b1-day01-s08",
+   "explanationAr": "«Eu vou tentar falar com o gerente ainda hoje.» — الكلمة الصحيحة هي «gerente»."
+  },
+  {
+   "id": "pt-b1-final-day01-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Quando eu ____ o trabalho, vou te ligar.",
+   "sentencePt": "Quando eu ____ o trabalho, vou te ligar.",
+   "choices": [
+    "termina",
+    "terminar",
+    "terminares",
+    "terminars"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day01",
+   "sourceSentenceId": "pt-b1-day01-s10",
+   "explanationAr": "«Quando eu terminar o trabalho, vou te ligar.» — الكلمة الصحيحة هي «terminar»."
+  },
+  {
+   "id": "pt-b1-final-day02-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Estamos pensando em abrir um negócio pequeno.",
+   "sentencePt": "Estamos pensando em abrir um negócio pequeno.",
+   "choices": [
+    "هل تذكر العاصفة في يناير؟",
+    "نفكّر في افتتاح مشروع صغير.",
+    "أحتاج أن أفتح حساباً في البنك.",
+    "المواصلات. كيف تذهبين إلى الوسط؟"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day02",
+   "sourceSentenceId": "pt-b1-day02-s02",
+   "explanationAr": "«Estamos pensando em abrir um negócio pequeno.» معناها «نفكّر في افتتاح مشروع صغير.»."
+  },
+  {
+   "id": "pt-b1-final-day02-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Tenho a intenção de começar a academia em janeiro.",
+   "sentencePt": "Tenho a intenção de começar a academia em janeiro.",
+   "choices": [
+    "لكن البيت بعيد عن كل شيء، نحتاج سيارة.",
+    "أنوي أن أبدأ النادي الرياضي في يناير.",
+    "في الصالة نافذة كبيرة تطلّ على الحديقة.",
+    "وفي الشخصية؟"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day02",
+   "sourceSentenceId": "pt-b1-day02-s04",
+   "explanationAr": "«Tenho a intenção de começar a academia em janeiro.» معناها «أنوي أن أبدأ النادي الرياضي في يناير.»."
+  },
+  {
+   "id": "pt-b1-final-day02-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Ele quer deixar o trabalho atual e procurar algo melhor.",
+   "sentencePt": "Ele quer deixar o trabalho atual e procurar algo melhor.",
+   "choices": [
+    "يبدو جيداً. يوماً ما أريد أن أراه.",
+    "يريد أن يترك عمله الحالي ويبحث عن شيء أفضل.",
+    "هذا شراء بعقل.",
+    "وماذا قال؟"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day02",
+   "sourceSentenceId": "pt-b1-day02-s06",
+   "explanationAr": "«Ele quer deixar o trabalho atual e procurar algo melhor.» معناها «يريد أن يترك عمله الحالي ويبحث عن شيء أفضل.»."
+  },
+  {
+   "id": "pt-b1-final-day02-q04",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Meu plano é economizar metade do salário todo mês.",
+   "sentencePt": "Meu plano é economizar metade do salário todo mês.",
+   "choices": [
+    "إذن للدراسة والتوفير، بورتو هي الأفضل.",
+    "أحتاج سيارة أجرة إلى الفندق.",
+    "حينها أبقى هنا وأدرس سنة أخرى.",
+    "خطّتي أن أوفّر نصف الراتب كل شهر."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day02",
+   "sourceSentenceId": "pt-b1-day02-s08",
+   "explanationAr": "«Meu plano é economizar metade do salário todo mês.» معناها «خطّتي أن أوفّر نصف الراتب كل شهر.»."
+  },
+  {
+   "id": "pt-b1-final-day02-q05",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Ainda não marquei as passagens, mas vou marcar esta semana.",
+   "sentencePt": "Ainda não marquei as passagens, mas vou marcar esta semana.",
+   "choices": [
+    "موسيقى عالية وأثاث يُجرّ على الأرض.",
+    "هل يمكنني التحدّث مع ماريا، من فضلك؟",
+    "لم أحجز التذاكر بعد، لكنني سأحجز هذا الأسبوع.",
+    "سأطلب نقلاً إلى الفرع هناك."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day02",
+   "sourceSentenceId": "pt-b1-day02-s10",
+   "explanationAr": "«Ainda não marquei as passagens, mas vou marcar esta semana.» معناها «لم أحجز التذاكر بعد، لكنني سأحجز هذا الأسبوع.»."
+  },
+  {
+   "id": "pt-b1-final-day03-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Se você chegar antes das oito, a gente toma café junto.",
+   "sentencePt": "Se você chegar antes das oito, a gente toma café junto.",
+   "choices": [
+    "وهل تستطيعين الدراسة بعد العمل؟",
+    "دعني أشرح ما حدث.",
+    "سأبقى أسبوعاً في لشبونة.",
+    "إذا وصلت قبل الثامنة، سنشرب القهوة معاً."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day03",
+   "sourceSentenceId": "pt-b1-day03-s02",
+   "explanationAr": "«Se você chegar antes das oito, a gente toma café junto.» معناها «إذا وصلت قبل الثامنة، سنشرب القهوة معاً.»."
+  },
+  {
+   "id": "pt-b1-final-day03-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Se eu fosse você, aceitaria a proposta.",
+   "sentencePt": "Se eu fosse você, aceitaria a proposta.",
+   "choices": [
+    "هذا غالٍ جداً بالنسبة لي.",
+    "لو كنت مكانك، لقبلت العرض.",
+    "وعندما يتوقف المترو؟",
+    "حيّ هادئ، فيه سوق عند الناصية وساحة في الوسط."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day03",
+   "sourceSentenceId": "pt-b1-day03-s04",
+   "explanationAr": "«Se eu fosse você, aceitaria a proposta.» معناها «لو كنت مكانك، لقبلت العرض.»."
+  },
+  {
+   "id": "pt-b1-final-day03-q03",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Se ____ de alguma coisa, me liga.",
+   "sentencePt": "Se ____ de alguma coisa, me liga.",
+   "choices": [
+    "precisa",
+    "precisares",
+    "precisar",
+    "precisars"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day03",
+   "sourceSentenceId": "pt-b1-day03-s06",
+   "explanationAr": "«Se precisar de alguma coisa, me liga.» — الكلمة الصحيحة هي «precisar»."
+  },
+  {
+   "id": "pt-b1-final-day03-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Se ela ____ todos os dias, vai passar no exame.",
+   "sentencePt": "Se ela ____ todos os dias, vai passar no exame.",
+   "choices": [
+    "estudars",
+    "estudar",
+    "estuda",
+    "estudares"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day03",
+   "sourceSentenceId": "pt-b1-day03-s08",
+   "explanationAr": "«Se ela estudar todos os dias, vai passar no exame.» — الكلمة الصحيحة هي «estudar»."
+  },
+  {
+   "id": "pt-b1-final-day03-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Se tudo ____ bem, nos vemos na sexta.",
+   "sentencePt": "Se tudo ____ bem, nos vemos na sexta.",
+   "choices": [
+    "correres",
+    "corre",
+    "correr",
+    "corrers"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day03",
+   "sourceSentenceId": "pt-b1-day03-s10",
+   "explanationAr": "«Se tudo correr bem, nos vemos na sexta.» — الكلمة الصحيحة هي «correr»."
+  },
+  {
+   "id": "pt-b1-final-day04-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Claro, sem problema, eu te ajudo agora.",
+   "sentencePt": "Claro, sem problema, eu te ajudo agora.",
+   "choices": [
+    "الشراء. تفضّلين المتجر أم الإنترنت؟",
+    "وأنا أيضاً. كنت أقارن الأسعار ليلة أمس.",
+    "أنا بخير أيضاً. أنهيت دورة البرتغالية الأسبوع الماضي.",
+    "بالتأكيد، لا مشكلة، سأساعدك الآن."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day04",
+   "sourceSentenceId": "pt-b1-day04-s02",
+   "explanationAr": "«Claro, sem problema, eu te ajudo agora.» معناها «بالتأكيد، لا مشكلة، سأساعدك الآن.»."
+  },
+  {
+   "id": "pt-b1-final-day04-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Será que você consegue revisar este texto até amanhã?",
+   "sentencePt": "Será que você consegue revisar este texto até amanhã?",
+   "choices": [
+    "كان رائعاً أن أراك، لنكرّرها.",
+    "هل يمكنك مراجعة هذا النص حتى الغد؟",
+    "وماذا ستفعل الآن بعد انتهاء الدورة؟",
+    "نعم يمكن. أحضري النص وسنقرأه معاً."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day04",
+   "sourceSentenceId": "pt-b1-day04-s04",
+   "explanationAr": "«Será que você consegue revisar este texto até amanhã?» معناها «هل يمكنك مراجعة هذا النص حتى الغد؟»."
+  },
+  {
+   "id": "pt-b1-final-day04-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Eu preciso de uma mão com a mudança no sábado.",
+   "sentencePt": "Eu preciso de uma mão com a mudança no sábado.",
+   "choices": [
+    "لست راضياً عن الخدمة.",
+    "أحتاج مساعدة في الانتقال يوم السبت.",
+    "والشقة؟ هل هي كبيرة؟",
+    "وهل يأخذ البنك رسماً على الحساب؟"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day04",
+   "sourceSentenceId": "pt-b1-day04-s06",
+   "explanationAr": "«Eu preciso de uma mão com a mudança no sábado.» معناها «أحتاج مساعدة في الانتقال يوم السبت.»."
+  },
+  {
+   "id": "pt-b1-final-day04-q04",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Você se importa se eu abrir a janela?",
+   "sentencePt": "Você se importa se eu abrir a janela?",
+   "choices": [
+    "سأحاول ألا أكرّر ذلك.",
+    "أفضل أصدقائي مضحك ومخلص جداً.",
+    "الشوربة مالحة قليلاً.",
+    "هل تمانع إن فتحت النافذة؟"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day04",
+   "sourceSentenceId": "pt-b1-day04-s08",
+   "explanationAr": "«Você se importa se eu abrir a janela?» معناها «هل تمانع إن فتحت النافذة؟»."
+  },
+  {
+   "id": "pt-b1-final-day04-q05",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Obrigado pela ajuda, eu não conseguiria sozinho.",
+   "sentencePt": "Obrigado pela ajuda, eu não conseguiria sozinho.",
+   "choices": [
+    "تحدّثت معه اليوم. اعتذرت عن الإزعاج وشرحت الوقت.",
+    "شكراً على المساعدة، لم أكن سأتمكّن وحدي.",
+    "فكّرت كثيراً، لكنني لم أقرّر كل شيء بعد.",
+    "سأتحدّث معها اليوم، لكنني لا أعد بشيء."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day04",
+   "sourceSentenceId": "pt-b1-day04-s10",
+   "explanationAr": "«Obrigado pela ajuda, eu não conseguiria sozinho.» معناها «شكراً على المساعدة، لم أكن سأتمكّن وحدي.»."
+  },
+  {
+   "id": "pt-b1-final-day05-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "No seu lugar, eu conversaria com ele com calma.",
+   "sentencePt": "No seu lugar, eu conversaria com ele com calma.",
+   "choices": [
+    "تعتمد على مساعدة إخوتها في الانتقال.",
+    "وأنتِ؟ لو أمكنك العيش في أي بلد، أيّ بلد تختارين؟",
+    "لو كنت مكانك، لكنت تحدّثت معه بهدوء.",
+    "وإن لم تجدي؟"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day05",
+   "sourceSentenceId": "pt-b1-day05-s02",
+   "explanationAr": "«No seu lugar, eu conversaria com ele com calma.» معناها «لو كنت مكانك، لكنت تحدّثت معه بهدوء.»."
+  },
+  {
+   "id": "pt-b1-final-day05-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Eu aconselho a marcar a consulta o quanto antes.",
+   "sentencePt": "Eu aconselho a marcar a consulta o quanto antes.",
+   "choices": [
+    "لو أمكنني، لعشت في البرتغال، لكن فقط إن وجدت عملاً هناك.",
+    "أهلاً عمر! هل تعرف بنايتي الجديدة؟",
+    "بناية صغيرة قريبة من الوسط، فيها مصعد وحاجب. الإيجار يشمل الماء والغاز.",
+    "أنصحك بحجز الموعد في أقرب وقت."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day05",
+   "sourceSentenceId": "pt-b1-day05-s04",
+   "explanationAr": "«Eu aconselho a marcar a consulta o quanto antes.» معناها «أنصحك بحجز الموعد في أقرب وقت.»."
+  },
+  {
+   "id": "pt-b1-final-day05-q03",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Vale a pena ____ mais uma semana.",
+   "sentencePt": "Vale a pena ____ mais uma semana.",
+   "choices": [
+    "esperars",
+    "esperares",
+    "espera",
+    "esperar"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day05",
+   "sourceSentenceId": "pt-b1-day05-s06",
+   "explanationAr": "«Vale a pena esperar mais uma semana.» — الكلمة الصحيحة هي «esperar»."
+  },
+  {
+   "id": "pt-b1-final-day05-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Você precisa se ____ menos com isso.",
+   "sentencePt": "Você precisa se ____ menos com isso.",
+   "choices": [
+    "preocupars",
+    "preocupares",
+    "preocupar",
+    "preocupa"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day05",
+   "sourceSentenceId": "pt-b1-day05-s08",
+   "explanationAr": "«Você precisa se preocupar menos com isso.» — الكلمة الصحيحة هي «preocupar»."
+  },
+  {
+   "id": "pt-b1-final-day05-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Tente explicar o problema com exemplos ____.",
+   "sentencePt": "Tente explicar o problema com exemplos ____.",
+   "choices": [
+    "concretoss",
+    "concretoes",
+    "concretos",
+    "concreto"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day05",
+   "sourceSentenceId": "pt-b1-day05-s10",
+   "explanationAr": "«Tente explicar o problema com exemplos concretos.» — الكلمة الصحيحة هي «concretos»."
+  },
+  {
+   "id": "pt-b1-final-day06-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Sério? E para onde você quer ir?",
+   "sentencePt": "Sério? E para onde você quer ir?",
+   "choices": [
+    "هل يمكنني دفع التذكرة بالبطاقة؟",
+    "حقاً؟ وإلى أين تريدين الذهاب؟",
+    "يتحدّث قليلاً، لكنه مضحك عندما يتحدّث.",
+    "أنا أتفرّج فقط، شكراً."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day06",
+   "sourceSentenceId": "pt-b1-day06-s04",
+   "explanationAr": "«Sério? E para onde você quer ir?» معناها «حقاً؟ وإلى أين تريدين الذهاب؟»."
+  },
+  {
+   "id": "pt-b1-final-day06-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Você já falou com o seu chefe sobre isso?",
+   "sentencePt": "Você já falou com o seu chefe sobre isso?",
+   "choices": [
+    "أرسلت رسالة فردّ بسرعة.",
+    "هل تحدّثت مع مديرك عن هذا؟",
+    "يريد أن يترك عمله الحالي ويبحث عن شيء أفضل.",
+    "والأحد، إن كانت الشمس ساطعة، نذهب إلى الحديقة."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day06",
+   "sourceSentenceId": "pt-b1-day06-s10",
+   "explanationAr": "«Você já falou com o seu chefe sobre isso?» معناها «هل تحدّثت مع مديرك عن هذا؟»."
+  },
+  {
+   "id": "pt-b1-final-day06-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Isso ajuda muito. E você, está animada?",
+   "sentencePt": "Isso ajuda muito. E você, está animada?",
+   "choices": [
+    "أي نوع من الضجيج؟",
+    "سأستمر في التدرّب بالبودكاست والمسلسلات.",
+    "من الغرفة يُرى النهر، خصوصاً في الصباح.",
+    "هذا يساعد كثيراً. وأنتِ، هل أنت متحمّسة؟"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day06",
+   "sourceSentenceId": "pt-b1-day06-s16",
+   "explanationAr": "«Isso ajuda muito. E você, está animada?» معناها «هذا يساعد كثيراً. وأنتِ، هل أنت متحمّسة؟»."
+  },
+  {
+   "id": "pt-b1-final-day06-q04",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Estou entre dois, e os dois são bons.",
+   "sentencePt": "Estou entre dois, e os dois são bons.",
+   "choices": [
+    "أنا اليوم متعب ومتضايق قليلاً.",
+    "لنتدرّب على مواقف الدورة، واحداً واحداً، كأنها حقيقية.",
+    "أنا بين اثنين، وكلاهما جيد.",
+    "الدرس يبدأ في الثامنة ويستمر ساعتين."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day06",
+   "sourceSentenceId": "pt-b1-day06-s22",
+   "explanationAr": "«Estou entre dois, e os dois são bons.» معناها «أنا بين اثنين، وكلاهما جيد.»."
+  },
+  {
+   "id": "pt-b1-final-day06-q05",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Obrigado! E se você se mudar, eu vou visitar.",
+   "sentencePt": "Obrigado! E se você se mudar, eu vou visitar.",
+   "choices": [
+    "المطبخ قديم، لكن فيه كل ما نحتاجه.",
+    "شكراً! وإذا انتقلتِ، سأزورك.",
+    "هل يمكنك إضافة رقم السجل الضريبي في الفاتورة؟",
+    "بالدراجة أصل أسرع من السيارة."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day06",
+   "sourceSentenceId": "pt-b1-day06-s28",
+   "explanationAr": "«Obrigado! E se você se mudar, eu vou visitar.» معناها «شكراً! وإذا انتقلتِ، سأزورك.»."
+  },
+  {
+   "id": "pt-b1-final-day07-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Eu acho que vale a pena tentar de novo.",
+   "sentencePt": "Eu acho que vale a pena tentar de novo.",
+   "choices": [
+    "هل تقبلون بطاقة الائتمان؟",
+    "أين غرفة القياس؟",
+    "أظنّ أن الأمر يستحقّ المحاولة مرة أخرى.",
+    "أنا اليوم متعب ومتضايق قليلاً."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day07",
+   "sourceSentenceId": "pt-b1-day07-s02",
+   "explanationAr": "«Eu acho que vale a pena tentar de novo.» معناها «أظنّ أن الأمر يستحقّ المحاولة مرة أخرى.»."
+  },
+  {
+   "id": "pt-b1-final-day07-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Não concordo totalmente, e vou explicar por quê.",
+   "sentencePt": "Não concordo totalmente, e vou explicar por quê.",
+   "choices": [
+    "دعني أرى... حوالي أربعين يورو في اليوم.",
+    "لا أوافق تماماً، وسأشرح السبب.",
+    "وعائلتك، ما رأيها في الفكرة؟",
+    "إن ذهبتِ، أخبريني. ربما أذهب أيضاً."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day07",
+   "sourceSentenceId": "pt-b1-day07-s04",
+   "explanationAr": "«Não concordo totalmente, e vou explicar por quê.» معناها «لا أوافق تماماً، وسأشرح السبب.»."
+  },
+  {
+   "id": "pt-b1-final-day07-q03",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Você tem razão, eu não tinha ____ nisso.",
+   "sentencePt": "Você tem razão, eu não tinha ____ nisso.",
+   "choices": [
+    "pensadas",
+    "pensado",
+    "pensada",
+    "pensados"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day07",
+   "sourceSentenceId": "pt-b1-day07-s06",
+   "explanationAr": "«Você tem razão, eu não tinha pensado nisso.» — الكلمة الصحيحة هي «pensado»."
+  },
+  {
+   "id": "pt-b1-final-day07-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Eu diria que os dois têm ____ bons.",
+   "sentencePt": "Eu diria que os dois têm ____ bons.",
+   "choices": [
+    "pontoss",
+    "ponto",
+    "pontos",
+    "pontoes"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day07",
+   "sourceSentenceId": "pt-b1-day07-s08",
+   "explanationAr": "«Eu diria que os dois têm pontos bons.» — الكلمة الصحيحة هي «pontos»."
+  },
+  {
+   "id": "pt-b1-final-day07-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Talvez você esteja certo, mas ainda tenho ____.",
+   "sentencePt": "Talvez você esteja certo, mas ainda tenho ____.",
+   "choices": [
+    "dúvidaes",
+    "dúvidass",
+    "dúvidas",
+    "dúvida"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day07",
+   "sourceSentenceId": "pt-b1-day07-s10",
+   "explanationAr": "«Talvez você esteja certo, mas ainda tenho dúvidas.» — الكلمة الصحيحة هي «dúvidas»."
+  },
+  {
+   "id": "pt-b1-final-day08-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Desculpe discordar, mas os dados mostram outra coisa.",
+   "sentencePt": "Desculpe discordar, mas os dados mostram outra coisa.",
+   "choices": [
+    "دعني أشرح ما حدث.",
+    "أغلقت كل النوافذ وبقيت بلا شبكة.",
+    "تهانينا بعيد ميلادك، كل التوفيق!",
+    "أعتذر عن الاختلاف، لكن البيانات تُظهر شيئاً آخر."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day08",
+   "sourceSentenceId": "pt-b1-day08-s02",
+   "explanationAr": "«Desculpe discordar, mas os dados mostram outra coisa.» معناها «أعتذر عن الاختلاف، لكن البيانات تُظهر شيئاً آخر.»."
+  },
+  {
+   "id": "pt-b1-final-day08-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Respeito a sua opinião, mesmo não concordando.",
+   "sentencePt": "Respeito a sua opinião, mesmo não concordando.",
+   "choices": [
+    "في السنة الماضية أمطرت تقريباً طوال الخريف.",
+    "تخصّص الإدارة، بلا شك.",
+    "أحترم رأيك، حتى لو لم أوافق.",
+    "المعذرة، لكن هذا الطبق ليس ما طلبته."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day08",
+   "sourceSentenceId": "pt-b1-day08-s04",
+   "explanationAr": "«Respeito a sua opinião, mesmo não concordando.» معناها «أحترم رأيك، حتى لو لم أوافق.»."
+  },
+  {
+   "id": "pt-b1-final-day08-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Talvez eu não tenha me explicado bem.",
+   "sentencePt": "Talvez eu não tenha me explicado bem.",
+   "choices": [
+    "هكذا يعرف الشخص قبل أن يعيد الاتصال.",
+    "ربما لم أشرح نفسي جيداً.",
+    "يمكننا أن نفعله الأحد، سيكون جافاً ومنعشاً.",
+    "قلقت عندما لم يردّ."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day08",
+   "sourceSentenceId": "pt-b1-day08-s06",
+   "explanationAr": "«Talvez eu não tenha me explicado bem.» معناها «ربما لم أشرح نفسي جيداً.»."
+  },
+  {
+   "id": "pt-b1-final-day08-q04",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Não estou convencido, mas posso estar enganado.",
+   "sentencePt": "Não estou convencido, mas posso estar enganado.",
+   "choices": [
+    "اترك رسالة بعد الإشارة.",
+    "في أي وقت تحتاج. آه، قبل أن أغلق، عندي فكرة.",
+    "لست مقتنعاً، لكن ربما أكون مخطئاً.",
+    "إذا كان لديّ وقت، سأمرّ ببيتك غداً."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day08",
+   "sourceSentenceId": "pt-b1-day08-s08",
+   "explanationAr": "«Não estou convencido, mas posso estar enganado.» معناها «لست مقتنعاً، لكن ربما أكون مخطئاً.»."
+  },
+  {
+   "id": "pt-b1-final-day08-q05",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Vamos deixar isso para conversar com calma depois.",
+   "sentencePt": "Vamos deixar isso para conversar com calma depois.",
+   "choices": [
+    "أهلاً عمر! هل فكّرت بالفعل فيما ستفعله في السنة القادمة؟",
+    "هل تقبلون بطاقة الائتمان؟",
+    "لنترك هذا لنتحدّث فيه بهدوء لاحقاً.",
+    "يوجد، لكنه يأخذ رسماً للزيارة المسائية."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day08",
+   "sourceSentenceId": "pt-b1-day08-s10",
+   "explanationAr": "«Vamos deixar isso para conversar com calma depois.» معناها «لنترك هذا لنتحدّث فيه بهدوء لاحقاً.»."
+  },
+  {
+   "id": "pt-b1-final-day09-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "O primeiro tem melhor localização que o segundo.",
+   "sentencePt": "O primeiro tem melhor localização que o segundo.",
+   "choices": [
+    "أهلاً عمر! يا له من حرّ اليوم!",
+    "الأول موقعه أفضل من الثاني.",
+    "عليّ تسليم التقرير حتى الجمعة.",
+    "جيد أنك ذهبت مبكراً."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day09",
+   "sourceSentenceId": "pt-b1-day09-s02",
+   "explanationAr": "«O primeiro tem melhor localização que o segundo.» معناها «الأول موقعه أفضل من الثاني.»."
+  },
+  {
+   "id": "pt-b1-final-day09-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "O plano mais caro inclui tudo, o mais simples não.",
+   "sentencePt": "O plano mais caro inclui tudo, o mais simples não.",
+   "choices": [
+    "اعتمد عليّ، سأصل مبكراً للمساعدة.",
+    "الخطّة الأغلى تشمل كل شيء، والأبسط لا.",
+    "إذن السبت نبقى في البيت ونشاهد فيلماً.",
+    "لديّ الأسبوعان الأولان."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day09",
+   "sourceSentenceId": "pt-b1-day09-s04",
+   "explanationAr": "«O plano mais caro inclui tudo, o mais simples não.» معناها «الخطّة الأغلى تشمل كل شيء، والأبسط لا.»."
+  },
+  {
+   "id": "pt-b1-final-day09-q03",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Os dois são ____, mas este chega mais rápido.",
+   "sentencePt": "Os dois são ____, mas este chega mais rápido.",
+   "choices": [
+    "parecidoss",
+    "parecido",
+    "parecidos",
+    "parecidoes"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day09",
+   "sourceSentenceId": "pt-b1-day09-s06",
+   "explanationAr": "«Os dois são parecidos, mas este chega mais rápido.» — الكلمة الصحيحة هي «parecidos»."
+  },
+  {
+   "id": "pt-b1-final-day09-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Este ano o ____ está mais alto do que no ano passado.",
+   "sentencePt": "Este ano o ____ está mais alto do que no ano passado.",
+   "choices": [
+    "alugue",
+    "aluguel",
+    "aluguels",
+    "alugueles"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day09",
+   "sourceSentenceId": "pt-b1-day09-s08",
+   "explanationAr": "«Este ano o aluguel está mais alto do que no ano passado.» — الكلمة الصحيحة هي «aluguel»."
+  },
+  {
+   "id": "pt-b1-final-day09-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "No fim, a ____ entre eles é pequena.",
+   "sentencePt": "No fim, a ____ entre eles é pequena.",
+   "choices": [
+    "diferenços",
+    "diferenço",
+    "diferença",
+    "diferenças"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day09",
+   "sourceSentenceId": "pt-b1-day09-s10",
+   "explanationAr": "«No fim, a diferença entre eles é pequena.» — الكلمة الصحيحة هي «diferença»."
+  },
+  {
+   "id": "pt-b1-final-day10-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Escolhi este curso depois de comparar as opções.",
+   "sentencePt": "Escolhi este curso depois de comparar as opções.",
+   "choices": [
+    "شكراً على المساعدة، لم أكن سأتمكّن وحدي.",
+    "اخترت هذه الدورة بعد مقارنة الخيارات.",
+    "ربما لم أشرح نفسي جيداً.",
+    "مدينتان: لشبونة أم بورتو. أيّهما أفضل للدراسة؟"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day10",
+   "sourceSentenceId": "pt-b1-day10-s02",
+   "explanationAr": "«Escolhi este curso depois de comparar as opções.» معناها «اخترت هذه الدورة بعد مقارنة الخيارات.»."
+  },
+  {
+   "id": "pt-b1-final-day10-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "A razão principal foi o tempo de viagem.",
+   "sentencePt": "A razão principal foi o tempo de viagem.",
+   "choices": [
+    "سأطلب نقلاً إلى الفرع هناك.",
+    "أريد الدفع، من فضلك. هل تقبلون البطاقة؟",
+    "اتفقنا. لكن أولاً عندي مشكلة في العمل.",
+    "كان السبب الرئيسي هو وقت الرحلة."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day10",
+   "sourceSentenceId": "pt-b1-day10-s04",
+   "explanationAr": "«A razão principal foi o tempo de viagem.» معناها «كان السبب الرئيسي هو وقت الرحلة.»."
+  },
+  {
+   "id": "pt-b1-final-day10-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Não foi uma decisão fácil, mas foi a certa.",
+   "sentencePt": "Não foi uma decisão fácil, mas foi a certa.",
+   "choices": [
+    "المترو يغلق منتصف الليل في أيام الأسبوع.",
+    "أوافق. سأحمل عرضاً مكتوباً.",
+    "لم يكن قراراً سهلاً، لكنه كان الصحيح.",
+    "هل يمكنك إحضار المزيد من الخبز، من فضلك؟"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day10",
+   "sourceSentenceId": "pt-b1-day10-s06",
+   "explanationAr": "«Não foi uma decisão fácil, mas foi a certa.» معناها «لم يكن قراراً سهلاً، لكنه كان الصحيح.»."
+  },
+  {
+   "id": "pt-b1-final-day10-q04",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Optei pelo mais simples para não complicar.",
+   "sentencePt": "Optei pelo mais simples para não complicar.",
+   "choices": [
+    "حيّ هادئ، فيه سوق عند الناصية وساحة في الوسط.",
+    "اخترت الأبسط لكي لا أعقّد الأمور.",
+    "عادةً أعمل من المنزل مرتين في الأسبوع.",
+    "الأصدقاء. هل ستذهب إلى حفلة آنا السبت؟"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day10",
+   "sourceSentenceId": "pt-b1-day10-s08",
+   "explanationAr": "«Optei pelo mais simples para não complicar.» معناها «اخترت الأبسط لكي لا أعقّد الأمور.»."
+  },
+  {
+   "id": "pt-b1-final-day10-q05",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Se voltasse atrás, tomaria a mesma decisão.",
+   "sentencePt": "Se voltasse atrás, tomaria a mesma decisão.",
+   "choices": [
+    "وصل الدفع يستحق صباح غد.",
+    "لديّ ساعتان من الاجتماعات المتتالية اليوم.",
+    "أحببتها قبل أن أعرفها.",
+    "لو عاد بي الزمن، لاتخذت القرار نفسه."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day10",
+   "sourceSentenceId": "pt-b1-day10-s10",
+   "explanationAr": "«Se voltasse atrás, tomaria a mesma decisão.» معناها «لو عاد بي الزمن، لاتخذت القرار نفسه.»."
+  },
+  {
+   "id": "pt-b1-final-day11-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Não devia ter falado assim com você.",
+   "sentencePt": "Não devia ter falado assim com você.",
+   "choices": [
+    "عادةً أعمل من المنزل مرتين في الأسبوع.",
+    "حقاً؟ أحتاج موقفاً قريباً من الوسط.",
+    "أحجز. كم شخصاً وفي أي ساعة؟",
+    "ما كان ينبغي أن أتحدّث معك بهذه الطريقة."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day11",
+   "sourceSentenceId": "pt-b1-day11-s02",
+   "explanationAr": "«Não devia ter falado assim com você.» معناها «ما كان ينبغي أن أتحدّث معك بهذه الطريقة.»."
+  },
+  {
+   "id": "pt-b1-final-day11-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Deixa eu explicar o que aconteceu.",
+   "sentencePt": "Deixa eu explicar o que aconteceu.",
+   "choices": [
+    "سأبقى أسبوعاً في لشبونة.",
+    "هل يمكنك إحضار قائمة الطعام، من فضلك؟",
+    "أنا لا آكل اللحوم الحمراء.",
+    "دعني أشرح ما حدث."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day11",
+   "sourceSentenceId": "pt-b1-day11-s04",
+   "explanationAr": "«Deixa eu explicar o que aconteceu.» معناها «دعني أشرح ما حدث.»."
+  },
+  {
+   "id": "pt-b1-final-day11-q03",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Desculpa o atraso, o trânsito estava ____.",
+   "sentencePt": "Desculpa o atraso, o trânsito estava ____.",
+   "choices": [
+    "impossíveles",
+    "impossível",
+    "impossíve",
+    "impossívels"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day11",
+   "sourceSentenceId": "pt-b1-day11-s06",
+   "explanationAr": "«Desculpa o atraso, o trânsito estava impossível.» — الكلمة الصحيحة هي «impossível»."
+  },
+  {
+   "id": "pt-b1-final-day11-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "____ falar sobre o assunto com calma?",
+   "sentencePt": "____ falar sobre o assunto com calma?",
+   "choices": [
+    "Podemoss",
+    "Podemo",
+    "Podemos",
+    "Podemoes"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day11",
+   "sourceSentenceId": "pt-b1-day11-s08",
+   "explanationAr": "«Podemos falar sobre o assunto com calma?» — الكلمة الصحيحة هي «Podemos»."
+  },
+  {
+   "id": "pt-b1-final-day11-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Está tudo bem ____ nós?",
+   "sentencePt": "Está tudo bem ____ nós?",
+   "choices": [
+    "entrees",
+    "entres",
+    "entr",
+    "entre"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day11",
+   "sourceSentenceId": "pt-b1-day11-s10",
+   "explanationAr": "«Está tudo bem entre nós?» — الكلمة الصحيحة هي «entre»."
+  },
+  {
+   "id": "pt-b1-final-day12-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "E o que você achou?",
+   "sentencePt": "E o que você achou?",
+   "choices": [
+    "هل يوجد مقاس آخر؟",
+    "طلبت قبل أسبوعين ولم يصل بعد.",
+    "لست راضياً عن الخدمة.",
+    "وماذا وجدتِ؟"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day12",
+   "sourceSentenceId": "pt-b1-day12-s04",
+   "explanationAr": "«E o que você achou?» معناها «وماذا وجدتِ؟»."
+  },
+  {
+   "id": "pt-b1-final-day12-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Então talvez o hotel ainda compense.",
+   "sentencePt": "Então talvez o hotel ainda compense.",
+   "choices": [
+    "أحببتها قبل أن أعرفها.",
+    "أعجبني. السبت فيلم، والأحد حديقة أو مطبخ.",
+    "إذن ربما الفندق أفضل.",
+    "سأطلب طاولة لأربعة في الثامنة وأخبرك."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day12",
+   "sourceSentenceId": "pt-b1-day12-s10",
+   "explanationAr": "«Então talvez o hotel ainda compense.» معناها «إذن ربما الفندق أفضل.»."
+  },
+  {
+   "id": "pt-b1-final-day12-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Vou falar com ela hoje, mas não prometo nada.",
+   "sentencePt": "Vou falar com ela hoje, mas não prometo nada.",
+   "choices": [
+    "أنت دائماً تجد حلاً.",
+    "سأتحدّث معها اليوم، لكنني لا أعد بشيء.",
+    "هذه فرصة، ليست مشكلة.",
+    "عشرة بالمئة أفضل من صفر. كثيرون لا يوفّرون شيئاً."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day12",
+   "sourceSentenceId": "pt-b1-day12-s16",
+   "explanationAr": "«Vou falar com ela hoje, mas não prometo nada.» معناها «سأتحدّث معها اليوم، لكنني لا أعد بشيء.»."
+  },
+  {
+   "id": "pt-b1-final-day12-q04",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Antes de reservar, me manda o link para eu ver.",
+   "sentencePt": "Antes de reservar, me manda o link para eu ver.",
+   "choices": [
+    "أنا أفكّر في الانتقال إلى مدينة أخرى.",
+    "ماذا تفعلين في موقف كهذا؟",
+    "هو مدين لي بخمسين ريالاً برازيلياً.",
+    "قبل الحجز، أرسلي لي الرابط لأراه."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day12",
+   "sourceSentenceId": "pt-b1-day12-s22",
+   "explanationAr": "«Antes de reservar, me manda o link para eu ver.» معناها «قبل الحجز، أرسلي لي الرابط لأراه.»."
+  },
+  {
+   "id": "pt-b1-final-day12-q05",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Justo. Dividimos o aluguel e a gasolina.",
+   "sentencePt": "Justo. Dividimos o aluguel e a gasolina.",
+   "choices": [
+    "هذا تفكير واقعي.",
+    "هل ستمطر في نهاية الأسبوع؟",
+    "منصف. نتقاسم الإيجار والبنزين.",
+    "والسعر؟"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day12",
+   "sourceSentenceId": "pt-b1-day12-s28",
+   "explanationAr": "«Justo. Dividimos o aluguel e a gasolina.» معناها «منصف. نتقاسم الإيجار والبنزين.»."
+  },
+  {
+   "id": "pt-b1-final-day13-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Fica no terceiro andar, sem elevador.",
+   "sentencePt": "Fica no terceiro andar, sem elevador.",
+   "choices": [
+    "وعندما تخطئين؟",
+    "الآن العمل. كيف يبدو أسبوعك؟",
+    "شكراً! وإذا انتقلتِ، سأزورك.",
+    "تقع في الطابق الثالث، بلا مصعد."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day13",
+   "sourceSentenceId": "pt-b1-day13-s02",
+   "explanationAr": "«Fica no terceiro andar, sem elevador.» معناها «تقع في الطابق الثالث، بلا مصعد.»."
+  },
+  {
+   "id": "pt-b1-final-day13-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "O bairro é tranquilo durante o dia e animado à noite.",
+   "sentencePt": "O bairro é tranquilo durante o dia e animado à noite.",
+   "choices": [
+    "سيكون الاجتماع يوم الخميس في العاشرة صباحاً.",
+    "الحيّ هادئ في النهار ونشيط في الليل.",
+    "هل يمكنني أخذ هذه الحقيبة معي إلى الطائرة؟",
+    "الخط ينقطع، لا أسمع جيداً."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day13",
+   "sourceSentenceId": "pt-b1-day13-s04",
+   "explanationAr": "«O bairro é tranquilo durante o dia e animado à noite.» معناها «الحيّ هادئ في النهار ونشيط في الليل.»."
+  },
+  {
+   "id": "pt-b1-final-day13-q03",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "A cozinha é antiga, mas tem tudo o que ____.",
+   "sentencePt": "A cozinha é antiga, mas tem tudo o que ____.",
+   "choices": [
+    "precisamoes",
+    "precisamoss",
+    "precisamos",
+    "precisamo"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day13",
+   "sourceSentenceId": "pt-b1-day13-s06",
+   "explanationAr": "«A cozinha é antiga, mas tem tudo o que precisamos.» — الكلمة الصحيحة هي «precisamos»."
+  },
+  {
+   "id": "pt-b1-final-day13-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "O ponto de ônibus fica a dois ____ a pé.",
+   "sentencePt": "O ponto de ônibus fica a dois ____ a pé.",
+   "choices": [
+    "minuto",
+    "minutoss",
+    "minutos",
+    "minutoes"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day13",
+   "sourceSentenceId": "pt-b1-day13-s08",
+   "explanationAr": "«O ponto de ônibus fica a dois minutos a pé.» — الكلمة الصحيحة هي «minutos»."
+  },
+  {
+   "id": "pt-b1-final-day13-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "No geral, é um lugar ____ para viver.",
+   "sentencePt": "No geral, é um lugar ____ para viver.",
+   "choices": [
+    "agradávels",
+    "agradável",
+    "agradáveles",
+    "agradáve"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day13",
+   "sourceSentenceId": "pt-b1-day13-s10",
+   "explanationAr": "«No geral, é um lugar agradável para viver.» — الكلمة الصحيحة هي «agradável»."
+  },
+  {
+   "id": "pt-b1-final-day14-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Pode trazer o cardápio, por favor?",
+   "sentencePt": "Pode trazer o cardápio, por favor?",
+   "choices": [
+    "وإن لم يردّوا؟",
+    "وإذا استأجرنا سيارة هناك؟ هل يصبح غالياً؟",
+    "هل يمكنك إحضار قائمة الطعام، من فضلك؟",
+    "الدراسة. كيف تفعلين كي لا تنسي الكلمات؟"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day14",
+   "sourceSentenceId": "pt-b1-day14-s02",
+   "explanationAr": "«Pode trazer o cardápio, por favor?» معناها «هل يمكنك إحضار قائمة الطعام، من فضلك؟»."
+  },
+  {
+   "id": "pt-b1-final-day14-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Eu queria a sopa e o peixe grelhado.",
+   "sentencePt": "Eu queria a sopa e o peixe grelhado.",
+   "choices": [
+    "سيارتي قديمة، أفضّل الاستئجار.",
+    "كم سعر تذكرة الحافلة هنا؟",
+    "أريد الشوربة والسمك المشوي.",
+    "بالنسبة لي، الأهم هو العائلة."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day14",
+   "sourceSentenceId": "pt-b1-day14-s04",
+   "explanationAr": "«Eu queria a sopa e o peixe grelhado.» معناها «أريد الشوربة والسمك المشوي.»."
+  },
+  {
+   "id": "pt-b1-final-day14-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Pode trazer mais água, por favor?",
+   "sentencePt": "Pode trazer mais água, por favor?",
+   "choices": [
+    "كم سعر هذا القميص؟",
+    "السكن والجيران. الجار الذي فوقنا يُحدث ضجيجاً كل ليلة.",
+    "هل يمكنك إحضار المزيد من الماء، من فضلك؟",
+    "رأيت. مطر غزير السبت بعد الظهر."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day14",
+   "sourceSentenceId": "pt-b1-day14-s06",
+   "explanationAr": "«Pode trazer mais água, por favor?» معناها «هل يمكنك إحضار المزيد من الماء، من فضلك؟»."
+  },
+  {
+   "id": "pt-b1-final-day14-q04",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Queria pagar, por favor. Aceita cartão?",
+   "sentencePt": "Queria pagar, por favor. Aceita cartão?",
+   "choices": [
+    "إذا كان لديّ وقت، سأمرّ ببيتك غداً.",
+    "الخط ينقطع، لا أسمع جيداً.",
+    "أريد الدفع، من فضلك. هل تقبلون البطاقة؟",
+    "قال إنه لم يكن يعلم أن الصوت ينتقل. كان لطيفاً جداً."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day14",
+   "sourceSentenceId": "pt-b1-day14-s08",
+   "explanationAr": "«Queria pagar, por favor. Aceita cartão?» معناها «أريد الدفع، من فضلك. هل تقبلون البطاقة؟»."
+  },
+  {
+   "id": "pt-b1-final-day14-q05",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Estava tudo ótimo, obrigado.",
+   "sentencePt": "Estava tudo ótimo, obrigado.",
+   "choices": [
+    "أختلف: التكلفة مرتفعة جداً.",
+    "أنا بخير أيضاً. أنهيت دورة البرتغالية الأسبوع الماضي.",
+    "صيغة الشرط والأفعال مع حروف الجر. لكن الآن لا أخاف من الحوار. شكراً يا سارة، كانت سنة جيدة.",
+    "كان كل شيء ممتازاً، شكراً."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day14",
+   "sourceSentenceId": "pt-b1-day14-s10",
+   "explanationAr": "«Estava tudo ótimo, obrigado.» معناها «كان كل شيء ممتازاً، شكراً.»."
+  },
+  {
+   "id": "pt-b1-final-day15-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "A minha reunião foi adiada para quinta-feira.",
+   "sentencePt": "A minha reunião foi adiada para quinta-feira.",
+   "choices": [
+    "آسف على التأخير، كان الزحام مستحيلاً.",
+    "تم تأجيل اجتماعي إلى يوم الخميس.",
+    "سأطلب طاولة لأربعة في الثامنة وأخبرك.",
+    "اتّفقنا. سنتحدّث في يناير."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day15",
+   "sourceSentenceId": "pt-b1-day15-s02",
+   "explanationAr": "«A minha reunião foi adiada para quinta-feira.» معناها «تم تأجيل اجتماعي إلى يوم الخميس.»."
+  },
+  {
+   "id": "pt-b1-final-day15-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "O chefe me pediu para ficar até mais tarde.",
+   "sentencePt": "O chefe me pediu para ficar até mais tarde.",
+   "choices": [
+    "صفي لي آنا، فأنا لا أعرفها.",
+    "أهلاً عمر! هل فكّرت بالفعل فيما ستفعله في السنة القادمة؟",
+    "طلب منّي المدير البقاء حتى وقت متأخر.",
+    "اترك رسالة بعد الإشارة."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day15",
+   "sourceSentenceId": "pt-b1-day15-s04",
+   "explanationAr": "«O chefe me pediu para ficar até mais tarde.» معناها «طلب منّي المدير البقاء حتى وقت متأخر.»."
+  },
+  {
+   "id": "pt-b1-final-day15-q03",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Costumo ____ em casa duas vezes por semana.",
+   "sentencePt": "Costumo ____ em casa duas vezes por semana.",
+   "choices": [
+    "trabalhares",
+    "trabalhars",
+    "trabalhar",
+    "trabalha"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day15",
+   "sourceSentenceId": "pt-b1-day15-s06",
+   "explanationAr": "«Costumo trabalhar em casa duas vezes por semana.» — الكلمة الصحيحة هي «trabalhar»."
+  },
+  {
+   "id": "pt-b1-final-day15-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Vou pedir para mudar o meu ____.",
+   "sentencePt": "Vou pedir para mudar o meu ____.",
+   "choices": [
+    "horária",
+    "horário",
+    "horários",
+    "horárias"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day15",
+   "sourceSentenceId": "pt-b1-day15-s08",
+   "explanationAr": "«Vou pedir para mudar o meu horário.» — الكلمة الصحيحة هي «horário»."
+  },
+  {
+   "id": "pt-b1-final-day15-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "____ começo mais cedo para sair mais cedo.",
+   "sentencePt": "____ começo mais cedo para sair mais cedo.",
+   "choices": [
+    "Amanhães",
+    "Amanhã",
+    "Amanhãs",
+    "Amanh"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day15",
+   "sourceSentenceId": "pt-b1-day15-s10",
+   "explanationAr": "«Amanhã começo mais cedo para sair mais cedo.» — الكلمة الصحيحة هي «Amanhã»."
+  },
+  {
+   "id": "pt-b1-final-day16-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "A conta veio mais alta do que o combinado.",
+   "sentencePt": "A conta veio mais alta do que o combinado.",
+   "choices": [
+    "الشراء. تفضّلين المتجر أم الإنترنت؟",
+    "هل يمكنك إحضار المزيد من الماء، من فضلك؟",
+    "جاءت الفاتورة أعلى مما اتّفقنا عليه.",
+    "لمَ لا تحاول التحدّث مع المسؤول؟"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day16",
+   "sourceSentenceId": "pt-b1-day16-s02",
+   "explanationAr": "«A conta veio mais alta do que o combinado.» معناها «جاءت الفاتورة أعلى مما اتّفقنا عليه.»."
+  },
+  {
+   "id": "pt-b1-final-day16-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Já espero há mais de meia hora.",
+   "sentencePt": "Já espero há mais de meia hora.",
+   "choices": [
+    "كانت خائفة من الطيران.",
+    "الشوربة مالحة قليلاً.",
+    "أنتظر منذ أكثر من نصف ساعة.",
+    "حينها أطلب استرداد المال وأقول إنني سأقيّم الشراء."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day16",
+   "sourceSentenceId": "pt-b1-day16-s04",
+   "explanationAr": "«Já espero há mais de meia hora.» معناها «أنتظر منذ أكثر من نصف ساعة.»."
+  },
+  {
+   "id": "pt-b1-final-day16-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Queria falar com o responsável, por favor.",
+   "sentencePt": "Queria falar com o responsável, por favor.",
+   "choices": [
+    "معك حق، نسيت أمر الطعام.",
+    "تخصّص الإدارة، بلا شك.",
+    "مساء الخير، هل هناك طاولة لشخصين؟",
+    "أريد التحدّث مع المسؤول، من فضلك."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day16",
+   "sourceSentenceId": "pt-b1-day16-s06",
+   "explanationAr": "«Queria falar com o responsável, por favor.» معناها «أريد التحدّث مع المسؤول، من فضلك.»."
+  },
+  {
+   "id": "pt-b1-final-day16-q04",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Tem como resolver isso hoje?",
+   "sentencePt": "Tem como resolver isso hoje?",
+   "choices": [
+    "أعرف، لكنني أتوتر عندما أتحدّث أمام الناس.",
+    "أحتاج مساعدة في الانتقال يوم السبت.",
+    "هل يمكن حلّ هذا اليوم؟",
+    "إذن جرّب أن تعرض الأرقام، لا الرأي."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day16",
+   "sourceSentenceId": "pt-b1-day16-s08",
+   "explanationAr": "«Tem como resolver isso hoje?» معناها «هل يمكن حلّ هذا اليوم؟»."
+  },
+  {
+   "id": "pt-b1-final-day16-q05",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Vou ter de pedir o reembolso.",
+   "sentencePt": "Vou ter de pedir o reembolso.",
+   "choices": [
+    "هل أحضر لك كوب ماء؟",
+    "سأضطر إلى طلب استرداد المبلغ.",
+    "في أي وقت تحتاج. آه، قبل أن أغلق، عندي فكرة.",
+    "لم يردّ، ربما كان مشغولاً."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day16",
+   "sourceSentenceId": "pt-b1-day16-s10",
+   "explanationAr": "«Vou ter de pedir o reembolso.» معناها «سأضطر إلى طلب استرداد المبلغ.»."
+  },
+  {
+   "id": "pt-b1-final-day17-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Preciso marcar uma consulta com o médico.",
+   "sentencePt": "Preciso marcar uma consulta com o médico.",
+   "choices": [
+    "نسيت الرقم السري الخاص ببطاقتي.",
+    "أحتاج إلى تحديد موعد مع الطبيب.",
+    "لا أحد منهما جيد مثل الذي رأيناه أمس.",
+    "شكراً لأنك أخبرتني، أفضّل أن أعرف."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day17",
+   "sourceSentenceId": "pt-b1-day17-s02",
+   "explanationAr": "«Preciso marcar uma consulta com o médico.» معناها «أحتاج إلى تحديد موعد مع الطبيب.»."
+  },
+  {
+   "id": "pt-b1-final-day17-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "A farmácia fica aberta até as dez.",
+   "sentencePt": "A farmácia fica aberta até as dez.",
+   "choices": [
+    "أهلاً عمر! هل فكّرت بالفعل فيما ستفعله في السنة القادمة؟",
+    "وإن أمطرت يوم الأحد أيضاً؟",
+    "لا تقلق، كل شيء سيكون على ما يرام.",
+    "الصيدلية مفتوحة حتى العاشرة."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day17",
+   "sourceSentenceId": "pt-b1-day17-s04",
+   "explanationAr": "«A farmácia fica aberta até as dez.» معناها «الصيدلية مفتوحة حتى العاشرة.»."
+  },
+  {
+   "id": "pt-b1-final-day17-q03",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Estou me ____ melhor esta semana.",
+   "sentencePt": "Estou me ____ melhor esta semana.",
+   "choices": [
+    "sentinda",
+    "sentindas",
+    "sentindo",
+    "sentindos"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day17",
+   "sourceSentenceId": "pt-b1-day17-s06",
+   "explanationAr": "«Estou me sentindo melhor esta semana.» — الكلمة الصحيحة هي «sentindo»."
+  },
+  {
+   "id": "pt-b1-final-day17-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "____ marcar um exame de sangue.",
+   "sentencePt": "____ marcar um exame de sangue.",
+   "choices": [
+    "Querias",
+    "Queria",
+    "Querio",
+    "Querios"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day17",
+   "sourceSentenceId": "pt-b1-day17-s08",
+   "explanationAr": "«Queria marcar um exame de sangue.» — الكلمة الصحيحة هي «Queria»."
+  },
+  {
+   "id": "pt-b1-final-day17-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Vou voltar ao médico na ____ semana.",
+   "sentencePt": "Vou voltar ao médico na ____ semana.",
+   "choices": [
+    "próximos",
+    "próxima",
+    "próximo",
+    "próximas"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day17",
+   "sourceSentenceId": "pt-b1-day17-s10",
+   "explanationAr": "«Vou voltar ao médico na próxima semana.» — الكلمة الصحيحة هي «próxima»."
+  },
+  {
+   "id": "pt-b1-final-day18-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "E o apartamento? É grande?",
+   "sentencePt": "E o apartamento? É grande?",
+   "choices": [
+    "لو كنت مكانك، لما وقّعت دون قراءة كل شيء.",
+    "والأحد، إن كانت الشمس ساطعة، نذهب إلى الحديقة.",
+    "والشقة؟ هل هي كبيرة؟",
+    "قلقت عندما لم يردّ."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day18",
+   "sourceSentenceId": "pt-b1-day18-s04",
+   "explanationAr": "«E o apartamento? É grande?» معناها «والشقة؟ هل هي كبيرة؟»."
+  },
+  {
+   "id": "pt-b1-final-day18-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Que tipo de barulho?",
+   "sentencePt": "Que tipo de barulho?",
+   "choices": [
+    "أحجز. كم شخصاً وفي أي ساعة؟",
+    "الهاتف. إن انقطع الاتصال، ماذا تفعلين؟",
+    "وإذا لم يوافقوا على الطلب؟",
+    "أي نوع من الضجيج؟"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day18",
+   "sourceSentenceId": "pt-b1-day18-s10",
+   "explanationAr": "«Que tipo de barulho?» معناها «أي نوع من الضجيج؟»."
+  },
+  {
+   "id": "pt-b1-final-day18-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Então fale com o síndico e registre a reclamação.",
+   "sentencePt": "Então fale com o síndico e registre a reclamação.",
+   "choices": [
+    "وعندما تخطئين؟",
+    "أتناول الدواء كل يوم.",
+    "هناك موقف حافلات أمام السوق.",
+    "حينها تحدّثي مع مدير المبنى وسجّلي الشكوى."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day18",
+   "sourceSentenceId": "pt-b1-day18-s16",
+   "explanationAr": "«Então fale com o síndico e registre a reclamação.» معناها «حينها تحدّثي مع مدير المبنى وسجّلي الشكوى.»."
+  },
+  {
+   "id": "pt-b1-final-day18-q04",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Que bom. Ele vai abaixar a música?",
+   "sentencePt": "Que bom. Ele vai abaixar a música?",
+   "choices": [
+    "أي حافلة تذهب إلى وسط المدينة؟",
+    "جيد. هل سيخفض الموسيقى؟",
+    "أحتاج رصيداً لإجراء مكالمات.",
+    "أودّ أن أعرف إن كان لديك وقت بعد ظهر اليوم."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day18",
+   "sourceSentenceId": "pt-b1-day18-s22",
+   "explanationAr": "«Que bom. Ele vai abaixar a música?» معناها «جيد. هل سيخفض الموسيقى؟»."
+  },
+  {
+   "id": "pt-b1-final-day18-q05",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Sério? Eu preciso de uma vaga perto do centro.",
+   "sentencePt": "Sério? Eu preciso de uma vaga perto do centro.",
+   "choices": [
+    "اتّفقنا. حظاً موفقاً في الحديث مع مديرك!",
+    "حقاً؟ أحتاج موقفاً قريباً من الوسط.",
+    "قبل الحجز، أرسلي لي الرابط لأراه.",
+    "هل كل شيء بخير بيننا؟"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day18",
+   "sourceSentenceId": "pt-b1-day18-s28",
+   "explanationAr": "«Sério? Eu preciso de uma vaga perto do centro.» معناها «حقاً؟ أحتاج موقفاً قريباً من الوسط.»."
+  },
+  {
+   "id": "pt-b1-final-day19-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "O caixa eletrônico fica na esquina.",
+   "sentencePt": "O caixa eletrônico fica na esquina.",
+   "choices": [
+    "اتُّفق. أخبريني عندما يتم الحجز.",
+    "بماذا تنصح؟",
+    "الصرّاف الآلي في ناصية الشارع.",
+    "الآن الصحة. هل ذهبتِ إلى الطبيب هذه السنة؟"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day19",
+   "sourceSentenceId": "pt-b1-day19-s02",
+   "explanationAr": "«O caixa eletrônico fica na esquina.» معناها «الصرّاف الآلي في ناصية الشارع.»."
+  },
+  {
+   "id": "pt-b1-final-day19-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Posso pagar em duas vezes?",
+   "sentencePt": "Posso pagar em duas vezes?",
+   "choices": [
+    "أحتاج رصيداً لإجراء مكالمات.",
+    "هل يمكنني الدفع على قسطين؟",
+    "فكرة جيدة. هل تعرفين أحداً يريد الذهاب؟",
+    "في حال أمطرت، سيكون الحفل داخل القاعة."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day19",
+   "sourceSentenceId": "pt-b1-day19-s04",
+   "explanationAr": "«Posso pagar em duas vezes?» معناها «هل يمكنني الدفع على قسطين؟»."
+  },
+  {
+   "id": "pt-b1-final-day19-q03",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Vou transferir o dinheiro pelo ____.",
+   "sentencePt": "Vou transferir o dinheiro pelo ____.",
+   "choices": [
+    "aplicativas",
+    "aplicativa",
+    "aplicativos",
+    "aplicativo"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day19",
+   "sourceSentenceId": "pt-b1-day19-s06",
+   "explanationAr": "«Vou transferir o dinheiro pelo aplicativo.» — الكلمة الصحيحة هي «aplicativo»."
+  },
+  {
+   "id": "pt-b1-final-day19-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "____ está o dólar hoje?",
+   "sentencePt": "____ está o dólar hoje?",
+   "choices": [
+    "Quantos",
+    "Quanta",
+    "Quantas",
+    "Quanto"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day19",
+   "sourceSentenceId": "pt-b1-day19-s08",
+   "explanationAr": "«Quanto está o dólar hoje?» — الكلمة الصحيحة هي «Quanto»."
+  },
+  {
+   "id": "pt-b1-final-day19-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Ele me deve ____ reais.",
+   "sentencePt": "Ele me deve ____ reais.",
+   "choices": [
+    "cinquento",
+    "cinquenta",
+    "cinquentos",
+    "cinquentas"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day19",
+   "sourceSentenceId": "pt-b1-day19-s10",
+   "explanationAr": "«Ele me deve cinquenta reais.» — الكلمة الصحيحة هي «cinquenta»."
+  },
+  {
+   "id": "pt-b1-final-day20-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Preciso despachar a mala grande.",
+   "sentencePt": "Preciso despachar a mala grande.",
+   "choices": [
+    "الموقف الأول: المستقبل. ماذا ستفعلين في السنة القادمة؟",
+    "أحتاج رصيداً لإجراء مكالمات.",
+    "هل يمكنني الدفع على قسطين؟",
+    "أحتاج أن أسجّل الحقيبة الكبيرة."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day20",
+   "sourceSentenceId": "pt-b1-day20-s02",
+   "explanationAr": "«Preciso despachar a mala grande.» معناها «أحتاج أن أسجّل الحقيبة الكبيرة.»."
+  },
+  {
+   "id": "pt-b1-final-day20-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "O voo está atrasado duas horas.",
+   "sentencePt": "O voo está atrasado duas horas.",
+   "choices": [
+    "الشوربة مالحة قليلاً.",
+    "كم سعر هذا القميص؟",
+    "الرحلة متأخرة ساعتين.",
+    "آسف على التأخير، كان الزحام مستحيلاً."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day20",
+   "sourceSentenceId": "pt-b1-day20-s04",
+   "explanationAr": "«O voo está atrasado duas horas.» معناها «الرحلة متأخرة ساعتين.»."
+  },
+  {
+   "id": "pt-b1-final-day20-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Onde fica o controle de passaporte?",
+   "sentencePt": "Onde fica o controle de passaporte?",
+   "choices": [
+    "أخي أكبر منّي بسنتين.",
+    "عادةً أعمل من المنزل مرتين في الأسبوع.",
+    "يجب أن ترتاح قليلاً قبل أن تكمل.",
+    "أين تفتيش الجوازات؟"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day20",
+   "sourceSentenceId": "pt-b1-day20-s06",
+   "explanationAr": "«Onde fica o controle de passaporte?» معناها «أين تفتيش الجوازات؟»."
+  },
+  {
+   "id": "pt-b1-final-day20-q04",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Reservei um quarto perto do centro.",
+   "sentencePt": "Reservei um quarto perto do centro.",
+   "choices": [
+    "وماذا ستفعل الآن بعد انتهاء الدورة؟",
+    "أرسله الآن. لكنني لا أعرف إن كانت هناك رسوم إلغاء.",
+    "حجزت غرفة قريبة من المركز.",
+    "أي حافلة تذهب إلى وسط المدينة؟"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day20",
+   "sourceSentenceId": "pt-b1-day20-s08",
+   "explanationAr": "«Reservei um quarto perto do centro.» معناها «حجزت غرفة قريبة من المركز.»."
+  },
+  {
+   "id": "pt-b1-final-day20-q05",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "A volta é no domingo à tarde.",
+   "sentencePt": "A volta é no domingo à tarde.",
+   "choices": [
+    "أحببتها قبل أن أعرفها.",
+    "أنا بخير يا سارة، وأنتِ؟ مضت أشهر منذ أن التقينا.",
+    "سأعود إلى الطبيب الأسبوع القادم.",
+    "العودة يوم الأحد بعد الظهر."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day20",
+   "sourceSentenceId": "pt-b1-day20-s10",
+   "explanationAr": "«A volta é no domingo à tarde.» معناها «العودة يوم الأحد بعد الظهر.»."
+  },
+  {
+   "id": "pt-b1-final-day21-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Fiquei preocupado quando ele não respondeu.",
+   "sentencePt": "Fiquei preocupado quando ele não respondeu.",
+   "choices": [
+    "لو أمكنني، لعشت في البرتغال، لكن فقط إن وجدت عملاً هناك.",
+    "أنتظر منذ أكثر من نصف ساعة.",
+    "غيّرت رأيي عندما رأيت الأرقام.",
+    "قلقت عندما لم يردّ."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day21",
+   "sourceSentenceId": "pt-b1-day21-s02",
+   "explanationAr": "«Fiquei preocupado quando ele não respondeu.» معناها «قلقت عندما لم يردّ.»."
+  },
+  {
+   "id": "pt-b1-final-day21-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Fiquei surpreso com o presente.",
+   "sentencePt": "Fiquei surpreso com o presente.",
+   "choices": [
+    "سأطلب نقلاً إلى الفرع هناك.",
+    "فوجئت بالهدية.",
+    "إذن للدراسة والتوفير، بورتو هي الأفضل.",
+    "الآن العمل. كيف يبدو أسبوعك؟"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day21",
+   "sourceSentenceId": "pt-b1-day21-s04",
+   "explanationAr": "«Fiquei surpreso com o presente.» معناها «فوجئت بالهدية.»."
+  },
+  {
+   "id": "pt-b1-final-day21-q03",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Ele ____ com raiva do irmão.",
+   "sentencePt": "Ele ____ com raiva do irmão.",
+   "choices": [
+    "ficoues",
+    "ficou",
+    "fico",
+    "ficous"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day21",
+   "sourceSentenceId": "pt-b1-day21-s06",
+   "explanationAr": "«Ele ficou com raiva do irmão.» — الكلمة الصحيحة هي «ficou»."
+  },
+  {
+   "id": "pt-b1-final-day21-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Fico ____ antes de falar em público.",
+   "sentencePt": "Fico ____ antes de falar em público.",
+   "choices": [
+    "nervosas",
+    "nervosa",
+    "nervosos",
+    "nervoso"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day21",
+   "sourceSentenceId": "pt-b1-day21-s08",
+   "explanationAr": "«Fico nervoso antes de falar em público.» — الكلمة الصحيحة هي «nervoso»."
+  },
+  {
+   "id": "pt-b1-final-day21-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Não se ____, vai dar tudo certo.",
+   "sentencePt": "Não se ____, vai dar tudo certo.",
+   "choices": [
+    "preocupees",
+    "preocup",
+    "preocupes",
+    "preocupe"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day21",
+   "sourceSentenceId": "pt-b1-day21-s10",
+   "explanationAr": "«Não se preocupe, vai dar tudo certo.» — الكلمة الصحيحة هي «preocupe»."
+  },
+  {
+   "id": "pt-b1-final-day22-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Tem em outro tamanho?",
+   "sentencePt": "Tem em outro tamanho?",
+   "choices": [
+    "إنه عيد ميلادها وستفرح برؤيتك.",
+    "هل يوجد مقاس آخر؟",
+    "هل تحدّثت مع مديرك عن هذا؟",
+    "أنتظر منذ أكثر من نصف ساعة."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day22",
+   "sourceSentenceId": "pt-b1-day22-s02",
+   "explanationAr": "«Tem em outro tamanho?» معناها «هل يوجد مقاس آخر؟»."
+  },
+  {
+   "id": "pt-b1-final-day22-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Posso experimentar?",
+   "sentencePt": "Posso experimentar?",
+   "choices": [
+    "أحتاج أن أتدرّب على النطق كل يوم.",
+    "هل يمكنني أن أقيسه؟",
+    "كانت خائفة من الطيران.",
+    "يأخذ رسماً صغيراً، لكن كان يمكنني التحويل إلى الحساب الرقمي."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day22",
+   "sourceSentenceId": "pt-b1-day22-s04",
+   "explanationAr": "«Posso experimentar?» معناها «هل يمكنني أن أقيسه؟»."
+  },
+  {
+   "id": "pt-b1-final-day22-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Aceita cartão de crédito?",
+   "sentencePt": "Aceita cartão de crédito?",
+   "choices": [
+    "حيوية ومنظّمة وصريحة جداً، لكنها ليست فظة أبداً.",
+    "أعتذر عن المخالفة، لكن الأرقام تُظهر شيئاً آخر.",
+    "حينها أبقى هنا وأدرس سنة أخرى.",
+    "هل تقبلون بطاقة الائتمان؟"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day22",
+   "sourceSentenceId": "pt-b1-day22-s06",
+   "explanationAr": "«Aceita cartão de crédito?» معناها «هل تقبلون بطاقة الائتمان؟»."
+  },
+  {
+   "id": "pt-b1-final-day22-q04",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Onde fica o provador?",
+   "sentencePt": "Onde fica o provador?",
+   "choices": [
+    "سنسافر في العطلة، لكننا لم نقرّر إلى أين بعد.",
+    "سآخذ هدية إلى حفل الزفاف.",
+    "أين غرفة القياس؟",
+    "قولي. أنا أسمعك."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day22",
+   "sourceSentenceId": "pt-b1-day22-s08",
+   "explanationAr": "«Onde fica o provador?» معناها «أين غرفة القياس؟»."
+  },
+  {
+   "id": "pt-b1-final-day22-q05",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Preciso de um recibo, por favor.",
+   "sentencePt": "Preciso de um recibo, por favor.",
+   "choices": [
+    "لا تقلق، كل شيء سيكون على ما يرام.",
+    "أحتاج إيصالاً، من فضلك.",
+    "انتهى الموعد أمس، لكن أحداً لم يخبرني.",
+    "أحتاج مساعدة في الانتقال يوم السبت."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day22",
+   "sourceSentenceId": "pt-b1-day22-s10",
+   "explanationAr": "«Preciso de um recibo, por favor.» معناها «أحتاج إيصالاً، من فضلك.»."
+  },
+  {
+   "id": "pt-b1-final-day23-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Qual é o prato do dia?",
+   "sentencePt": "Qual é o prato do dia?",
+   "choices": [
+    "بعد سنتين سيكون لديهم بيتهم الخاص.",
+    "إذن ربما الفندق أفضل.",
+    "ما هو طبق اليوم؟",
+    "هي طويلة، شعرها مجعّد، وتتحدّث بسرعة كبيرة."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day23",
+   "sourceSentenceId": "pt-b1-day23-s02",
+   "explanationAr": "«Qual é o prato do dia?» معناها «ما هو طبق اليوم؟»."
+  },
+  {
+   "id": "pt-b1-final-day23-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "A sopa está um pouco salgada.",
+   "sentencePt": "A sopa está um pouco salgada.",
+   "choices": [
+    "سأنتقل إلى حيّ آخر وربما أبدأ دورة في التصوير.",
+    "اخترت الأبسط لكي لا أعقّد الأمور.",
+    "أنوي أن أبدأ النادي الرياضي في يناير.",
+    "الشوربة مالحة قليلاً."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day23",
+   "sourceSentenceId": "pt-b1-day23-s04",
+   "explanationAr": "«A sopa está um pouco salgada.» معناها «الشوربة مالحة قليلاً.»."
+  },
+  {
+   "id": "pt-b1-final-day23-q03",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "A conta, por favor, ____ puder.",
+   "sentencePt": "A conta, por favor, ____ puder.",
+   "choices": [
+    "quandas",
+    "quandos",
+    "quanda",
+    "quando"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day23",
+   "sourceSentenceId": "pt-b1-day23-s06",
+   "explanationAr": "«A conta, por favor, quando puder.» — الكلمة الصحيحة هي «quando»."
+  },
+  {
+   "id": "pt-b1-final-day23-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "____ uma mesa perto da janela.",
+   "sentencePt": "____ uma mesa perto da janela.",
+   "choices": [
+    "Reserveies",
+    "Reserveis",
+    "Reserve",
+    "Reservei"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day23",
+   "sourceSentenceId": "pt-b1-day23-s08",
+   "explanationAr": "«Reservei uma mesa perto da janela.» — الكلمة الصحيحة هي «Reservei»."
+  },
+  {
+   "id": "pt-b1-final-day23-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "____ dividir a conta?",
+   "sentencePt": "____ dividir a conta?",
+   "choices": [
+    "Podemoss",
+    "Podemo",
+    "Podemoes",
+    "Podemos"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day23",
+   "sourceSentenceId": "pt-b1-day23-s10",
+   "explanationAr": "«Podemos dividir a conta?» — الكلمة الصحيحة هي «Podemos»."
+  },
+  {
+   "id": "pt-b1-final-day24-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Vi. Chuva forte no sábado à tarde.",
+   "sentencePt": "Vi. Chuva forte no sábado à tarde.",
+   "choices": [
+    "هل تحدّثت مع مديرك عن هذا؟",
+    "سأستمر في التدرّب بالبودكاست والمسلسلات.",
+    "رأيت. مطر غزير السبت بعد الظهر.",
+    "إذا وصلت قبل الثامنة، سنشرب القهوة معاً."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day24",
+   "sourceSentenceId": "pt-b1-day24-s04",
+   "explanationAr": "«Vi. Chuva forte no sábado à tarde.» معناها «رأيت. مطر غزير السبت بعد الظهر.»."
+  },
+  {
+   "id": "pt-b1-final-day24-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "A primavera. Não faz calor demais e as folhas ficam verdes.",
+   "sentencePt": "A primavera. Não faz calor demais e as folhas ficam verdes.",
+   "choices": [
+    "أحجز. كم شخصاً وفي أي ساعة؟",
+    "إذا احتجت مساعدة في التسجيل، أخبرني.",
+    "سنسافر في العطلة، لكننا لم نقرّر إلى أين بعد.",
+    "الربيع. لا يكون الجو حاراً جداً والأوراق تبقى خضراء."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day24",
+   "sourceSentenceId": "pt-b1-day24-s10",
+   "explanationAr": "«A primavera. Não faz calor demais e as folhas ficam verdes.» معناها «الربيع. لا يكون الجو حاراً جداً والأوراق تبقى خضراء.»."
+  },
+  {
+   "id": "pt-b1-final-day24-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Lembro. O vento levou o guarda-sol e faltou luz.",
+   "sentencePt": "Lembro. O vento levou o guarda-sol e faltou luz.",
+   "choices": [
+    "بوابة الصعود تغيّرت إلى رقم عشرة.",
+    "أتذكر. حملت الريح المظلة وانقطعت الكهرباء.",
+    "المشكلة الوحيدة هي ضجيج السيارات في الشارع الأمامي.",
+    "الأول موقعه أفضل من الثاني."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day24",
+   "sourceSentenceId": "pt-b1-day24-s16",
+   "explanationAr": "«Lembro. O vento levou o guarda-sol e faltou luz.» معناها «أتذكر. حملت الريح المظلة وانقطعت الكهرباء.»."
+  },
+  {
+   "id": "pt-b1-final-day24-q04",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Combinado. Levo o guarda-chuva mesmo assim.",
+   "sentencePt": "Combinado. Levo o guarda-chuva mesmo assim.",
+   "choices": [
+    "إذن انتهت المشكلة.",
+    "المعذرة، لكن هذا الطبق ليس ما طلبته.",
+    "اتفقنا. سآخذ المظلة على أي حال.",
+    "هل يمكنني التحدّث مع ماريا، من فضلك؟"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day24",
+   "sourceSentenceId": "pt-b1-day24-s22",
+   "explanationAr": "«Combinado. Levo o guarda-chuva mesmo assim.» معناها «اتفقنا. سآخذ المظلة على أي حال.»."
+  },
+  {
+   "id": "pt-b1-final-day24-q05",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Com esse tempo, é o jeito.",
+   "sentencePt": "Com esse tempo, é o jeito.",
+   "choices": [
+    "الطعام. لنتعشّى خارجاً اليوم. هل تحجزين؟",
+    "تحدّثت معه اليوم. اعتذرت عن الإزعاج وشرحت الوقت.",
+    "إذن لننظر في الجدول معاً ونحلّ الشك.",
+    "مع هذا الطقس، هذا هو الحل."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day24",
+   "sourceSentenceId": "pt-b1-day24-s28",
+   "explanationAr": "«Com esse tempo, é o jeito.» معناها «مع هذا الطقس، هذا هو الحل.»."
+  },
+  {
+   "id": "pt-b1-final-day25-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "O metrô fecha à meia-noite durante a semana.",
+   "sentencePt": "O metrô fecha à meia-noite durante a semana.",
+   "choices": [
+    "وهل يأخذ البنك رسماً على الحساب؟",
+    "المترو يغلق منتصف الليل في أيام الأسبوع.",
+    "سأطلب طاولة لأربعة في الثامنة وأخبرك.",
+    "المشكلة الوحيدة هي ضجيج السيارات في الشارع الأمامي."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day25",
+   "sourceSentenceId": "pt-b1-day25-s02",
+   "explanationAr": "«O metrô fecha à meia-noite durante a semana.» معناها «المترو يغلق منتصف الليل في أيام الأسبوع.»."
+  },
+  {
+   "id": "pt-b1-final-day25-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Vou a pé, o escritório é perto daqui.",
+   "sentencePt": "Vou a pé, o escritório é perto daqui.",
+   "choices": [
+    "لشبونة أكبر وفيها دورات أكثر، لكنها أغلى بكثير.",
+    "سأذهب سيراً، المكتب قريب من هنا.",
+    "اتفقنا. لكن أولاً عندي مشكلة في العمل.",
+    "لا تقلق، كل شيء سيكون على ما يرام."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day25",
+   "sourceSentenceId": "pt-b1-day25-s04",
+   "explanationAr": "«Vou a pé, o escritório é perto daqui.» معناها «سأذهب سيراً، المكتب قريب من هنا.»."
+  },
+  {
+   "id": "pt-b1-final-day25-q03",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Desço na próxima ____ e troco de linha.",
+   "sentencePt": "Desço na próxima ____ e troco de linha.",
+   "choices": [
+    "estaçãas",
+    "estação",
+    "estaçãos",
+    "estaçãa"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day25",
+   "sourceSentenceId": "pt-b1-day25-s06",
+   "explanationAr": "«Desço na próxima estação e troco de linha.» — الكلمة الصحيحة هي «estação»."
+  },
+  {
+   "id": "pt-b1-final-day25-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Perdi o último trem e ____ de táxi.",
+   "sentencePt": "Perdi o último trem e ____ de táxi.",
+   "choices": [
+    "volteies",
+    "volte",
+    "voltei",
+    "volteis"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day25",
+   "sourceSentenceId": "pt-b1-day25-s08",
+   "explanationAr": "«Perdi o último trem e voltei de táxi.» — الكلمة الصحيحة هي «voltei»."
+  },
+  {
+   "id": "pt-b1-final-day25-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "De ____ chego mais rápido que de carro.",
+   "sentencePt": "De ____ chego mais rápido que de carro.",
+   "choices": [
+    "bicicletos",
+    "bicicleto",
+    "bicicleta",
+    "bicicletas"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day25",
+   "sourceSentenceId": "pt-b1-day25-s10",
+   "explanationAr": "«De bicicleta chego mais rápido que de carro.» — الكلمة الصحيحة هي «bicicleta»."
+  },
+  {
+   "id": "pt-b1-final-day26-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Aprendo melhor quando escrevo as palavras.",
+   "sentencePt": "Aprendo melhor quando escrevo as palavras.",
+   "choices": [
+    "أي فصل تفضّل؟",
+    "حينها أطلب استرداد المال وأقول إنني سأقيّم الشراء.",
+    "نعم يمكن. أحضري النص وسنقرأه معاً.",
+    "أتعلّم أفضل عندما أكتب الكلمات."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day26",
+   "sourceSentenceId": "pt-b1-day26-s02",
+   "explanationAr": "«Aprendo melhor quando escrevo as palavras.» معناها «أتعلّم أفضل عندما أكتب الكلمات.»."
+  },
+  {
+   "id": "pt-b1-final-day26-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Não entendi a pergunta, pode repetir?",
+   "sentencePt": "Não entendi a pergunta, pode repetir?",
+   "choices": [
+    "منصف. نتقاسم الإيجار والبنزين.",
+    "فكرة جيدة. هل تعرفين أحداً يريد الذهاب؟",
+    "هل يمكنك إحضار المزيد من الماء، من فضلك؟",
+    "لم أفهم السؤال، هل يمكنك تكراره؟"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day26",
+   "sourceSentenceId": "pt-b1-day26-s04",
+   "explanationAr": "«Não entendi a pergunta, pode repetir?» معناها «لم أفهم السؤال، هل يمكنك تكراره؟»."
+  },
+  {
+   "id": "pt-b1-final-day26-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Fiz um exame e passei com boa nota.",
+   "sentencePt": "Fiz um exame e passei com boa nota.",
+   "choices": [
+    "سأتصل مرة أخرى بعد نصف ساعة.",
+    "هو صديق قديم من الجامعة.",
+    "قدّمت امتحاناً ونجحت بدرجة جيدة.",
+    "هل كل شيء بخير بيننا؟"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day26",
+   "sourceSentenceId": "pt-b1-day26-s06",
+   "explanationAr": "«Fiz um exame e passei com boa nota.» معناها «قدّمت امتحاناً ونجحت بدرجة جيدة.»."
+  },
+  {
+   "id": "pt-b1-final-day26-q04",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Esqueci o significado desta palavra.",
+   "sentencePt": "Esqueci o significado desta palavra.",
+   "choices": [
+    "أهلاً يا عمر! هل فكّرت أين سنقضي العطلة هذا العام؟",
+    "غضب من أخيه.",
+    "نسيت معنى هذه الكلمة.",
+    "أحتاج رصيداً لإجراء مكالمات."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day26",
+   "sourceSentenceId": "pt-b1-day26-s08",
+   "explanationAr": "«Esqueci o significado desta palavra.» معناها «نسيت معنى هذه الكلمة.»."
+  },
+  {
+   "id": "pt-b1-final-day26-q05",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Quero falar com mais confiança no próximo ano.",
+   "sentencePt": "Quero falar com mais confiança no próximo ano.",
+   "choices": [
+    "آسف على التأخير، كان الزحام مستحيلاً.",
+    "أريد أن أتحدّث بثقة أكبر في السنة القادمة.",
+    "هذا ليس ما طلبته.",
+    "يمكننا أن نفعله الأحد، سيكون جافاً ومنعشاً."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day26",
+   "sourceSentenceId": "pt-b1-day26-s10",
+   "explanationAr": "«Quero falar com mais confiança no próximo ano.» معناها «أريد أن أتحدّث بثقة أكبر في السنة القادمة.»."
+  },
+  {
+   "id": "pt-b1-final-day27-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Posso falar com a Maria, por favor?",
+   "sentencePt": "Posso falar com a Maria, por favor?",
+   "choices": [
+    "هل يمكنك أن تريني أين أخطأت؟",
+    "وهل تحدّثتِ معه؟",
+    "هل يمكنني التحدّث مع ماريا، من فضلك؟",
+    "أحتاج إيصالاً، من فضلك."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day27",
+   "sourceSentenceId": "pt-b1-day27-s02",
+   "explanationAr": "«Posso falar com a Maria, por favor?» معناها «هل يمكنني التحدّث مع ماريا، من فضلك؟»."
+  },
+  {
+   "id": "pt-b1-final-day27-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Deixe uma mensagem depois do sinal.",
+   "sentencePt": "Deixe uma mensagem depois do sinal.",
+   "choices": [
+    "الجزء الأخير: الحصيلة. ماذا تأخذ من هذا المستوى؟",
+    "اترك رسالة بعد الإشارة.",
+    "هناك مخبز في الزاوية يفتح في السادسة.",
+    "هل ستمطر في نهاية الأسبوع؟"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day27",
+   "sourceSentenceId": "pt-b1-day27-s04",
+   "explanationAr": "«Deixe uma mensagem depois do sinal.» معناها «اترك رسالة بعد الإشارة.»."
+  },
+  {
+   "id": "pt-b1-final-day27-q03",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Meu celular ficou sem ____.",
+   "sentencePt": "Meu celular ficou sem ____.",
+   "choices": [
+    "baterios",
+    "baterias",
+    "bateria",
+    "baterio"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day27",
+   "sourceSentenceId": "pt-b1-day27-s06",
+   "explanationAr": "«Meu celular ficou sem bateria.» — الكلمة الصحيحة هي «bateria»."
+  },
+  {
+   "id": "pt-b1-final-day27-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Ele não ____, talvez esteja ocupado.",
+   "sentencePt": "Ele não ____, talvez esteja ocupado.",
+   "choices": [
+    "atende",
+    "atendeu",
+    "atendeus",
+    "atendeues"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day27",
+   "sourceSentenceId": "pt-b1-day27-s08",
+   "explanationAr": "«Ele não atendeu, talvez esteja ocupado.» — الكلمة الصحيحة هي «atendeu»."
+  },
+  {
+   "id": "pt-b1-final-day27-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Preciso de crédito para fazer ____.",
+   "sentencePt": "Preciso de crédito para fazer ____.",
+   "choices": [
+    "chamadass",
+    "chamada",
+    "chamadaes",
+    "chamadas"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day27",
+   "sourceSentenceId": "pt-b1-day27-s10",
+   "explanationAr": "«Preciso de crédito para fazer chamadas.» — الكلمة الصحيحة هي «chamadas»."
+  },
+  {
+   "id": "pt-b1-final-day28-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Você quer vir jantar lá em casa?",
+   "sentencePt": "Você quer vir jantar lá em casa?",
+   "choices": [
+    "تحتاج أن تقلق أقل بشأن هذا.",
+    "أوافقك، لكنني أرى مشكلة.",
+    "هل يوجد مقاس آخر؟",
+    "هل تريد أن تأتي للعشاء في بيتنا؟"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day28",
+   "sourceSentenceId": "pt-b1-day28-s02",
+   "explanationAr": "«Você quer vir jantar lá em casa?» معناها «هل تريد أن تأتي للعشاء في بيتنا؟»."
+  },
+  {
+   "id": "pt-b1-final-day28-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Ele é um amigo antigo da faculdade.",
+   "sentencePt": "Ele é um amigo antigo da faculdade.",
+   "choices": [
+    "يبدو جيداً. ولأي مدة العقد؟",
+    "هي أكثر شخص منظّم في الفريق.",
+    "اشتريت هذا أمس وهو مكسور بالفعل.",
+    "هو صديق قديم من الجامعة."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day28",
+   "sourceSentenceId": "pt-b1-day28-s04",
+   "explanationAr": "«Ele é um amigo antigo da faculdade.» معناها «هو صديق قديم من الجامعة.»."
+  },
+  {
+   "id": "pt-b1-final-day28-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Vou levar um presente para o casamento.",
+   "sentencePt": "Vou levar um presente para o casamento.",
+   "choices": [
+    "شكراً على المساعدة، لم أكن سأتمكّن وحدي.",
+    "لديها عينان بنيتان وابتسامة جميلة.",
+    "سآخذ هدية إلى حفل الزفاف.",
+    "هل يوجد مقاس آخر؟"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day28",
+   "sourceSentenceId": "pt-b1-day28-s06",
+   "explanationAr": "«Vou levar um presente para o casamento.» معناها «سآخذ هدية إلى حفل الزفاف.»."
+  },
+  {
+   "id": "pt-b1-final-day28-q04",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Ela convidou todos os colegas para o jantar.",
+   "sentencePt": "Ela convidou todos os colegas para o jantar.",
+   "choices": [
+    "أودّ القول إن لكليهما نقاطاً جيدة.",
+    "سأتحدّث معها اليوم، لكنني لا أعد بشيء.",
+    "بيت على الساحل أرخص من فندق.",
+    "دعت كل الزملاء إلى العشاء."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day28",
+   "sourceSentenceId": "pt-b1-day28-s08",
+   "explanationAr": "«Ela convidou todos os colegas para o jantar.» معناها «دعت كل الزملاء إلى العشاء.»."
+  },
+  {
+   "id": "pt-b1-final-day28-q05",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Meus parabéns pela promoção, você mereceu.",
+   "sentencePt": "Meus parabéns pela promoção, você mereceu.",
+   "choices": [
+    "والشقة؟ هل هي كبيرة؟",
+    "تهانينا بالترقية، كنت تستحقها.",
+    "انتهى الموعد أمس، لكن أحداً لم يخبرني.",
+    "جيد. هل سيخفض الموسيقى؟"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day28",
+   "sourceSentenceId": "pt-b1-day28-s10",
+   "explanationAr": "«Meus parabéns pela promoção, você mereceu.» معناها «تهانينا بالترقية، كنت تستحقها.»."
+  },
+  {
+   "id": "pt-b1-final-day29-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Ela é muito simpática e sempre sorri.",
+   "sentencePt": "Ela é muito simpática e sempre sorri.",
+   "choices": [
+    "أي مشكلة؟",
+    "فيها غرفتا نوم وصالة ومطبخ صغير. نافذة الغرفة تطلّ على الفناء.",
+    "هي لطيفة جداً وتبتسم دائماً.",
+    "لهذا أخرج دائماً قبل الموعد بنصف ساعة."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day29",
+   "sourceSentenceId": "pt-b1-day29-s02",
+   "explanationAr": "«Ela é muito simpática e sempre sorri.» معناها «هي لطيفة جداً وتبتسم دائماً.»."
+  },
+  {
+   "id": "pt-b1-final-day29-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Ele é uma pessoa calma e muito paciente.",
+   "sentencePt": "Ele é uma pessoa calma e muito paciente.",
+   "choices": [
+    "أعجبني. السبت فيلم، والأحد حديقة أو مطبخ.",
+    "والسيارة، نستأجر هناك أم نأخذ سيارتك؟",
+    "أختلف: التكلفة مرتفعة جداً.",
+    "هو شخص هادئ وصبور جداً."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day29",
+   "sourceSentenceId": "pt-b1-day29-s04",
+   "explanationAr": "«Ele é uma pessoa calma e muito paciente.» معناها «هو شخص هادئ وصبور جداً.»."
+  },
+  {
+   "id": "pt-b1-final-day29-q03",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Meu chefe é ____, mas é justo.",
+   "sentencePt": "Meu chefe é ____, mas é justo.",
+   "choices": [
+    "exigentes",
+    "exigent",
+    "exigente",
+    "exigentees"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day29",
+   "sourceSentenceId": "pt-b1-day29-s06",
+   "explanationAr": "«Meu chefe é exigente, mas é justo.» — الكلمة الصحيحة هي «exigente»."
+  },
+  {
+   "id": "pt-b1-final-day29-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Ele fala pouco, mas quando fala é ____.",
+   "sentencePt": "Ele fala pouco, mas quando fala é ____.",
+   "choices": [
+    "engraçada",
+    "engraçadas",
+    "engraçados",
+    "engraçado"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day29",
+   "sourceSentenceId": "pt-b1-day29-s08",
+   "explanationAr": "«Ele fala pouco, mas quando fala é engraçado.» — الكلمة الصحيحة هي «engraçado»."
+  },
+  {
+   "id": "pt-b1-final-day29-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Meu ____ amigo é engraçado e muito leal.",
+   "sentencePt": "Meu ____ amigo é engraçado e muito leal.",
+   "choices": [
+    "melhores",
+    "melho",
+    "melhor",
+    "melhors"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day29",
+   "sourceSentenceId": "pt-b1-day29-s10",
+   "explanationAr": "«Meu melhor amigo é engraçado e muito leal.» — الكلمة الصحيحة هي «melhor»."
+  },
+  {
+   "id": "pt-b1-final-day30-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Eu preciso praticar a fala, e com você é mais fácil.",
+   "sentencePt": "Eu preciso praticar a fala, e com você é mais fácil.",
+   "choices": [
+    "هل تحدّثت مع مديرك عن هذا؟",
+    "طلب منّي المدير البقاء حتى وقت متأخر.",
+    "لست مقتنعاً، لكن ربما أكون مخطئاً.",
+    "أحتاج أن أتدرّب على الكلام، ومعك أسهل."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day30",
+   "sourceSentenceId": "pt-b1-day30-s16",
+   "explanationAr": "«Eu preciso praticar a fala, e com você é mais fácil.» معناها «أحتاج أن أتدرّب على الكلام، ومعك أسهل.»."
+  },
+  {
+   "id": "pt-b1-final-day30-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Meu irmão quer largar o emprego sem ter outro.",
+   "sentencePt": "Meu irmão quer largar o emprego sem ter outro.",
+   "choices": [
+    "هل ستخبرني عندما تصل؟",
+    "ما هو رقم هاتفك؟",
+    "أخي يريد ترك العمل دون أن يكون لديه غيره.",
+    "تهانينا بالترقية، كنت تستحقها."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b1-day30",
+   "sourceSentenceId": "pt-b1-day30-s46",
+   "explanationAr": "«Meu irmão quer largar o emprego sem ter outro.» معناها «أخي يريد ترك العمل دون أن يكون لديه غيره.»."
+  },
+  {
+   "id": "pt-b1-final-day30-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Agora o trabalho. Como é a sua semana?",
+   "sentencePt": "Agora o trabalho. Como é a sua semana?",
+   "choices": [
+    "لديّ الأسبوعان الأولان.",
+    "مضى وقت طويل منذ أن التقينا.",
+    "غداً أبدأ أبكر لأنصرف أبكر.",
+    "الآن العمل. كيف يبدو أسبوعك؟"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day30",
+   "sourceSentenceId": "pt-b1-day30-s76",
+   "explanationAr": "«Agora o trabalho. Como é a sua semana?» معناها «الآن العمل. كيف يبدو أسبوعك؟»."
+  },
+  {
+   "id": "pt-b1-final-day30-q04",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Compras. Você prefere loja física ou internet?",
+   "sentencePt": "Compras. Você prefere loja física ou internet?",
+   "choices": [
+    "جيد، أنت تأخذ المظلة وأنا آخذ القهوة.",
+    "الشراء. تفضّلين المتجر أم الإنترنت؟",
+    "ليس بعد. أخشى أن أبدو فظة.",
+    "أين غرفة القياس؟"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b1-day30",
+   "sourceSentenceId": "pt-b1-day30-s106",
+   "explanationAr": "«Compras. Você prefere loja física ou internet?» معناها «الشراء. تفضّلين المتجر أم الإنترنت؟»."
+  },
+  {
+   "id": "pt-b1-final-day30-q05",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Amigos. Você vai à festa da Ana no sábado?",
+   "sentencePt": "Amigos. Você vai à festa da Ana no sábado?",
+   "choices": [
+    "بالدراجة أصل أسرع من السيارة.",
+    "أحتاج رصيداً لإجراء مكالمات.",
+    "كثيراً. وفي الشتاء يكون الجو بارداً ويُظلم مبكراً.",
+    "الأصدقاء. هل ستذهب إلى حفلة آنا السبت؟"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b1-day30",
+   "sourceSentenceId": "pt-b1-day30-s136",
+   "explanationAr": "«Amigos. Você vai à festa da Ana no sábado?» معناها «الأصدقاء. هل ستذهب إلى حفلة آنا السبت؟»."
+  }
+ ]
+}
